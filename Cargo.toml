@@ -1,0 +1,17 @@
+[package]
+name = "esp-p4-bootstat"
+version = "0.1.0"
+edition = "2021"
+description = "Boot status diagnostic record (last reset reason, boot count, crash count, accumulated uptime hours, last panic PC) on a dedicated ESP32-P4 flash partition. Append-log inside one 4 KB sector for write wear-leveling. Pure Rust no_std core + ROM-flash helpers (read/erase/write). Sister crate to esp-p4-ota / esp-p4-boot-history / esp-p4-crashdump."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/babasha/esp-p4-bootstat"
+readme = "README.md"
+keywords = ["esp32p4", "no-std", "embedded", "espressif", "diagnostics"]
+categories = ["embedded", "no-std", "hardware-support"]
+
+[lib]
+name = "p4_bootstat"
+path = "src/lib.rs"
+
+[features]
+default = []
